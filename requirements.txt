@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pymupdf
+chromadb
+openai
+python-multipart
