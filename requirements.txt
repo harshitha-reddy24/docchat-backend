@@ -2,5 +2,9 @@ fastapi
 uvicorn
 pymupdf
 chromadb
-openai
+groq
+sentence-transformers
 python-multipart
+torch
+transformers
+huggingface-hub
